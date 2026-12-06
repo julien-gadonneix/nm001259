@@ -1,0 +1,92 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Valdas Noreika": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24058740.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/nc/niaa006",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001259",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001259",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.ijpsycho.2009.06.002",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Noreika_DATA1 (Noreika et al., 2023)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.10 GB (326 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains sleep EEG recordings from the Dream EEG and Mentation (DREAM) collection (Noreika_DATA1), contributed by Valdas Noreika, Mila Oravecz and Lisa Svartsjö. It comprises 324 EDF recordings sampled at 2000 Hz, covering serial awakenings during NREM and REM sleep, and is organised in BIDS format. The 324 subject labels derive from upstream file and folder names; the source record text indicates about 10 participants, and no mapping of labels to participants was inferred. The recordings support studies of neural correlates of dreaming and mentation across sleep stages.",
+  "methods_description": "EEG recordings come from the DREAM collection (Noreika_DATA1) and relate to the early-night serial awakenings paradigm (Noreika et al., 2009). Recordings are stored as unmodified EDF files at 2000 Hz, with only the header date, patient and recording fields anonymised. Subject, session, task and run labels are taken from upstream file and folder names. The study protocol was approved by the Ethical Board of the University of Turku, and all participants signed informed consent following the Declaration of Helsinki.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "REM sleep"
+    },
+    {
+      "term": "NREM sleep"
+    },
+    {
+      "term": "serial awakenings"
+    },
+    {
+      "term": "consciousness"
+    },
+    {
+      "term": "dreaming"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "mentation"
+    }
+  ],
+  "source_hash": "ff22f6b41f97314ee9baa5ed650017c2b694f8a3ad0a1a33d3df23d8fdda57f7"
+}
