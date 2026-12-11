@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)",
-  "description": "A sleep EEG dataset recorded using an early-night serial awakenings paradigm, in which participants were repeatedly awakened during NREM and REM sleep to collect reports of dreaming and mentation. It is part of the Dream EEG and Mentation (DREAM) collection and has been converted to BIDS. It contains 324 EDF recordings sampled at 2000 Hz, covering about 5.4 hours of data in total. The upstream record states about 10 participants, whereas the file and folder names yield 324 distinct subject labels (apparently one per awakening/recording). The labels are used as-is, and no mapping of labels to participants was inferred. Task labels reflect the awakening sequence (e.g. n1a1, n2a3). Related previous publications (Wong et al., 2020, the Dream Catcher experiment; Noreika et al., 2009, the serial awakenings paradigm) are cited as references and are not this dataset's own data paper.",
-  "methods_description": "Polysomnographic EEG was recorded in the early part of the night with serial awakenings, and the data were stored as EDF files with a sampling frequency of 2000 Hz. Participants gave informed consent, and the protocol was approved by the Ethical Board of the University of Turku.",
+  "description": "Sleep EEG recordings collected with an early-night serial awakenings paradigm, in which participants were repeatedly awakened during sleep to elicit reports of dreaming and mentation. The dataset is part of the Dream EEG and Mentation (DREAM) collection. The upstream record text mentions 10 participants, while the 324 EDF recordings carry 324 distinct subject labels derived from awakening-based file names (labels are not mapped to individual participants). Data were sampled at 2000 Hz across numbered awakening tasks. It supports research on the neural correlates of dreaming consciousness.",
+  "methods_description": "Polysomnographic EEG was recorded at 2000 Hz during early-night sleep with serial awakenings. Recordings are provided as unmodified EDF files with anonymised headers and were packaged into BIDS from the original Figshare deposit. The study protocol was approved by the Ethical Board of the University of Turku.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,6 +24,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
+      "term": "serial awakenings"
+    },
+    {
       "term": "NREM sleep"
     },
     {
@@ -33,10 +36,7 @@
       "term": "polysomnography"
     },
     {
-      "term": "serial awakenings"
-    },
-    {
-      "term": "mentation"
+      "term": "consciousness"
     }
   ],
   "related_identifiers": [
@@ -48,7 +48,7 @@
     {
       "identifier": "10.1093/nc/niaa006",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001259",
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5acf54eaae0401c751f48f7e748d4dae7ca2fcf73d82e813f743ea11974abb7a"
+  "source_hash": "b543e022eac63e123182a4b875e0d345a7394420dff39b763ba52c5a36428759"
 }
