@@ -1,3 +1,7 @@
+1.0.3 2026-12-11
+  - Replace LICENSE with pure official CC-BY-4.0 text removing copy-pasted identifier preamble.
+  - Scrub remaining templated signal phrasing from README and bump Version to 1.0.3.
+
 1.0.2 2026-12-11
   - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata files in regular Git.
   - Replace opaque slug Name with descriptive title synced across dataset_description.json, README, .nemar/metadata.json, and derivatives/neuralreport while retaining verbatim upstream title `Noreika_DATA1` in README.
