@@ -1,9 +1,44 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)",
+  "description": "A sleep EEG dataset recorded using an early-night serial awakenings paradigm, in which participants were repeatedly awakened during NREM and REM sleep to collect reports of dreaming and mentation. It is part of the Dream EEG and Mentation (DREAM) collection and has been converted to BIDS. It contains 324 EDF recordings sampled at 2000 Hz, covering about 5.4 hours of data in total. The upstream record states about 10 participants, whereas the file and folder names yield 324 distinct subject labels (apparently one per awakening/recording). The labels are used as-is, and no mapping of labels to participants was inferred. Task labels reflect the awakening sequence (e.g. n1a1, n2a3). Related previous publications (Wong et al., 2020, the Dream Catcher experiment; Noreika et al., 2009, the serial awakenings paradigm) are cited as references and are not this dataset's own data paper.",
+  "methods_description": "Polysomnographic EEG was recorded in the early part of the night with serial awakenings, and the data were stored as EDF files with a sampling frequency of 2000 Hz. Participants gave informed consent, and the protocol was approved by the Ethical Board of the University of Turku.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Valdas Noreika": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "NREM sleep"
+    },
+    {
+      "term": "REM sleep"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "serial awakenings"
+    },
+    {
+      "term": "mentation"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.24058740.v1",
@@ -31,14 +66,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.10 GB (326 files)"
   ],
@@ -50,43 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains sleep EEG recordings from the Dream EEG and Mentation (DREAM) collection (Noreika_DATA1), contributed by Valdas Noreika, Mila Oravecz and Lisa Svartsjö. It comprises 324 EDF recordings sampled at 2000 Hz, covering serial awakenings during NREM and REM sleep, and is organised in BIDS format. The 324 subject labels derive from upstream file and folder names; the source record text indicates about 10 participants, and no mapping of labels to participants was inferred. The recordings support studies of neural correlates of dreaming and mentation across sleep stages.",
-  "methods_description": "EEG recordings come from the DREAM collection (Noreika_DATA1) and relate to the early-night serial awakenings paradigm (Noreika et al., 2009). Recordings are stored as unmodified EDF files at 2000 Hz, with only the header date, patient and recording fields anonymised. Subject, session, task and run labels are taken from upstream file and folder names. The study protocol was approved by the Ethical Board of the University of Turku, and all participants signed informed consent following the Declaration of Helsinki.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "REM sleep"
-    },
-    {
-      "term": "NREM sleep"
-    },
-    {
-      "term": "serial awakenings"
-    },
-    {
-      "term": "consciousness"
-    },
-    {
-      "term": "dreaming"
-    },
-    {
-      "term": "polysomnography"
-    },
-    {
-      "term": "mentation"
-    }
-  ],
-  "source_hash": "ff22f6b41f97314ee9baa5ed650017c2b694f8a3ad0a1a33d3df23d8fdda57f7"
+  "source_hash": "5acf54eaae0401c751f48f7e748d4dae7ca2fcf73d82e813f743ea11974abb7a"
 }
