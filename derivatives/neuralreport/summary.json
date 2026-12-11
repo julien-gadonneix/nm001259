@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T11:59:14+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Noreika_DATA1 (Noreika et al., 2023)",
+  "dataset_title": "Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

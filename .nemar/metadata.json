@@ -31,7 +31,7 @@
       "relation_type": "References"
     }
   ],
-  "title": "Noreika_DATA1 (Noreika et al., 2023)",
+  "title": "Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",

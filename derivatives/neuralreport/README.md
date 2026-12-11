@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Noreika_DATA1 (Noreika et al., 2023)`.
+Automated signal quality and feasibility summary for `Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
