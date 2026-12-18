@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)",
-  "description": "This dataset contains sleep EEG recordings collected using an early-night serial awakenings paradigm, in which participants were repeatedly awakened during early-night sleep to study dreaming and mentation. It is part of the Dream EEG and Mentation (DREAM) collection and is packaged in BIDS format from the original Figshare deposit (Noreika_DATA1), whose README lists Valdas Noreika, Mila Oravecz and Lisa Svartsjö as authors. The recordings were sampled at 2000 Hz and cover multiple awakening sessions across NREM and REM sleep stages. Note on participant counts: the upstream record text mentions about 10 participants, while the upstream file and folder names carry 324 distinct subject labels (one per awakening recording). The labels are used as-is, and no mapping of labels to participants was inferred.",
-  "methods_description": "Overnight sleep EEG was recorded with an early-night serial awakenings paradigm, with participants awakened repeatedly during sleep. Recordings were sampled at 2000 Hz and stored as EDF files. Each awakening was a separate recording, named by its task label (for example n1a1 for night 1, awakening 1).",
+  "description": "This dataset contains sleep EEG recordings from an early-night serial awakenings paradigm, in which participants were awakened repeatedly during NREM and REM sleep to study dreaming and mentation. It comprises 324 EEG segments from 10 source participants, about 5.4 hours of data in total, sampled at 2000 Hz. The BIDS sub-* labels (sub-001 to sub-324) identify individual segments, not participants, because the upstream release provides no participant-to-segment mapping. It is a BIDS conversion of the DREAM database deposit Noreika_DATA1 (authors: Valdas Noreika, Mila Oravecz, Lisa Svartsjö).",
+  "methods_description": "Overnight sleep EEG was recorded in the early-night serial awakenings paradigm. The recordings are stored as EDF files, with segments labelled by sleep stage and awakening number. They were packaged into BIDS without filtering or resampling, and header identifiers were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,7 +36,10 @@
       "term": "mentation"
     },
     {
-      "term": "NREM dreaming"
+      "term": "polysomnography"
+    },
+    {
+      "term": "consciousness"
     }
   ],
   "related_identifiers": [
@@ -82,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "749fca1dc5083bfdd2a51d0c1322f4353b60db7e3828304582f9c1110d69f949"
+  "source_hash": "f41e01691e151c06b57533b3570dd90a61603d98df63d8089c14131b82fbd9fc"
 }
