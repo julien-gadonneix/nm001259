@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)",
-  "description": "Sleep EEG dataset from an early-night serial awakenings paradigm, comprising 324 EEG segments from 10 participants, about 5.4 hours of data in total. Recordings were collected around awakenings from NREM and REM sleep to study dreaming and mentation. The data are repackaged in BIDS from the DREAM Noreika_DATA1 Figshare deposit.",
-  "methods_description": "Overnight sleep EEG was recorded with serial awakenings in the early night, sampled at 2000 Hz. Recordings are stored as EDF segments, one BIDS recording per upstream file, with header date and patient fields anonymised. Participants gave informed consent and the protocol was approved by the Ethical Board of the University of Turku.",
+  "description": "Early-night serial awakenings sleep EEG recordings from 10 participants, packaged as 324 EEG segments, from the DREAM (Dream EEG and Mentation) collection. Participants were awakened repeatedly during early-night sleep, a paradigm for studying NREM dreaming and the neural correlates of dreaming consciousness. The data are raw EDF recordings sampled at 2000 Hz, with a total duration of about 5.4 hours, converted to BIDS from the upstream Figshare deposit.",
+  "methods_description": "Sleep EEG was recorded at 2000 Hz during early-night sleep with serial awakenings. Recordings were split into 324 segments, stored as unmodified EDF files and packaged into BIDS with anonymised headers. Study approval came from the Ethical Board of the University of Turku, and all participants gave informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,19 +24,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
-      "term": "serial awakenings"
-    },
-    {
       "term": "NREM sleep"
     },
     {
-      "term": "REM sleep"
+      "term": "serial awakenings"
     },
     {
-      "term": "mentation"
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
     },
     {
-      "term": "dream experience"
+      "term": "polysomnography"
     }
   ],
   "related_identifiers": [
@@ -82,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2119a9bd5952a0bb282b5f4d83e7d4efff56bc4abd76b2b119915c969a5aa632"
+  "source_hash": "1c0956fa1b825cd017c90990907d0be85b6cec1e078d8729271e81b6fbc0df0a"
 }
