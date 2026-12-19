@@ -35,7 +35,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original rec
 
 ## At a glance
 
-- 324 participant(s); 324 EEG recording(s); task(s): n1a1, n1a10, n1a2, n1a3, n1a4, n1a5, n1a6, n1a7, n1a8, n1a9, n2a1, n2a2, n2a3, n2a4, n2a5, n2a6, n2a7, n2a8, n2a9, n3a1, n3a10, n3a11, n3a2, n3a3, n3a4, n3a5, n3a6, n3a7, n3a8, n3a9, n4a1, n4a10, n4a2, n4a3, n4a4, n4a5, n4a6, n4a7, n4a8, n4a9; device (sidecar): n/a; sampling 2000.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
+- 10 source participants across 324 segments (recording-level labels, not 324 independent people); 324 EEG recording(s); task(s): n1a1, n1a10, n1a2, n1a3, n1a4, n1a5, n1a6, n1a7, n1a8, n1a9, n2a1, n2a2, n2a3, n2a4, n2a5, n2a6, n2a7, n2a8, n2a9, n3a1, n3a10, n3a11, n3a2, n3a3, n3a4, n3a5, n3a6, n3a7, n3a8, n3a9, n4a1, n4a10, n4a2, n4a3, n4a4, n4a5, n4a6, n4a7, n4a8, n4a9; device (sidecar): n/a; sampling 2000.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Licence basis
 

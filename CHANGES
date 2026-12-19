@@ -1,3 +1,6 @@
+1.0.6 2026-12-19
+  - Made 10 source participants vs 324 recording-level segment labels consistent across README.
+
 1.0.5 2026-12-18
   - Clarified in README that the dataset contains 10 source participants across 324 EEG segments, that per-segment sub-001..sub-324 labels are not participant IDs, and that participant-level splits cannot be verified.
 
