@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Early-Night Serial Awakenings Sleep EEG Dataset (DREAM Noreika_DATA1, Noreika et al., 2023)",
-  "description": "This dataset contains sleep EEG recordings from an early-night serial awakenings paradigm, in which participants were awakened repeatedly during NREM and REM sleep to study dreaming and mentation. It comprises 324 EEG segments from 10 source participants, about 5.4 hours of data in total, sampled at 2000 Hz. The BIDS sub-* labels (sub-001 to sub-324) identify individual segments, not participants, because the upstream release provides no participant-to-segment mapping. It is a BIDS conversion of the DREAM database deposit Noreika_DATA1 (authors: Valdas Noreika, Mila Oravecz, Lisa Svartsjö).",
-  "methods_description": "Overnight sleep EEG was recorded in the early-night serial awakenings paradigm. The recordings are stored as EDF files, with segments labelled by sleep stage and awakening number. They were packaged into BIDS without filtering or resampling, and header identifiers were anonymised.",
+  "description": "Sleep EEG dataset from an early-night serial awakenings paradigm, comprising 324 EEG segments from 10 participants, about 5.4 hours of data in total. Recordings were collected around awakenings from NREM and REM sleep to study dreaming and mentation. The data are repackaged in BIDS from the DREAM Noreika_DATA1 Figshare deposit.",
+  "methods_description": "Overnight sleep EEG was recorded with serial awakenings in the early night, sampled at 2000 Hz. Recordings are stored as EDF segments, one BIDS recording per upstream file, with header date and patient fields anonymised. Participants gave informed consent and the protocol was approved by the Ethical Board of the University of Turku.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,10 +36,7 @@
       "term": "mentation"
     },
     {
-      "term": "polysomnography"
-    },
-    {
-      "term": "consciousness"
+      "term": "dream experience"
     }
   ],
   "related_identifiers": [
@@ -85,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f41e01691e151c06b57533b3570dd90a61603d98df63d8089c14131b82fbd9fc"
+  "source_hash": "2119a9bd5952a0bb282b5f4d83e7d4efff56bc4abd76b2b119915c969a5aa632"
 }
