@@ -45,4 +45,4 @@ The Figshare API record states no licence; the licence of this deposit (CC-BY-4.
 
 ## Participant of each segment (added in 1.0.7)
 
-The `sub-*` labels are the upstream Case IDs (324 labels: `sub-001` to `sub-326` without `sub-020`, `sub-111`, `sub-243`, plus `sub-500`), one per 60 s segment. The deposit's `Records.csv` gives the participant (`Subject ID`) of every Case ID; `participants.tsv` holds it as `source_participant`: 10 participants with 31-35 segments each. Receipt: `code/receipts/2026-12-23_participant-mapping.md`.
+The `sub-*` labels are the upstream Case IDs (324 labels: `sub-001` to `sub-326` without `sub-020`, `sub-111`, `sub-243`, plus `sub-500`), one per 60 s segment. The deposit's `Records.csv` gives the participant (`Subject ID`) of every Case ID; `participants.tsv` holds it as `source_participant`: 10 participants with 31-35 segments each. This supersedes the two statements above that the release supplies no participant-to-segment mapping and that none was added. Receipt: `code/receipts/2026-12-23_participant-mapping.md`.
